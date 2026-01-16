@@ -1,1 +1,2 @@
 Hello Good Morning
+Welcome to lab session, let's understand how git and github works. 
